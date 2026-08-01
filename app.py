@@ -106,7 +106,7 @@ with col_sidebar:
                 st.rerun()
 
 
-            numero_whatsapp = "5255799193"
+            numero_whatsapp = "525579919336"
             mensaje_pedido = "¡Hola! Quiero armar este kit de estampas Panini: \n\n"
             for item, cant in st.session_state.carrito.items():
                 mensaje_pedido += f"• {item} (x{cant})\n"
